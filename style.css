@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  /* background-color: rgb(255, 238, 0); */
+  background-image: url(images/background.jpeg);
+  /* background-image:url(images/bg.jpg); */
+  background-size: cover;
+}
+.logo {
+  display: block; 
+  margin: 20px auto; 
+  width: 90%; 
+  max-height: 200px; 
+  background-size: cover;
+}
+
+.searchh {
+  position: flex;
+  align-items: center;
+  justify-items: center;
+  margin-bottom: 30px;
+}
+h2 {
+  color: #333;
+}
+input[type="text"] {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: large;
+}
+button[type="submit"] {
+  padding: 10px 25px;
+  font-size: medium;
+  background-color: rgb(228, 157, 25);
+  color: white;
+  text-shadow: 0 0 2px black;
+  border: 2px solid rgb(253, 165, 0);
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button[type="submit"]:hover {
+  padding: 10px 25px;
+  font-size: medium;
+  background-color: rgba(245, 168, 25, 0.866);
+  color: white;
+  text-shadow: 0 0 2px gray;
+  border: 2px solid orange;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.container {
+  display: flex; 
+  flex-wrap: wrap; /* لعرض البطاقات في أكثر من صف إذا كثرت */
+  align-items: center; /* لمحاذاة رأسياً (يمكن تعديل حسب الحاجة) */
+  justify-content: center; /* لتوسيط البطاقات أفقياً */
+  gap: 10px; /* المسافة بين البطاقات */
+  margin: 10px; /* المسافة حول الحاوية */
+  /* background-color: #fff20094; */
+  padding: 20px;
+  border-radius: 10px;
+}
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  width: 200px;
+  height: 300px; /* ثبّتنا الارتفاع */
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* يوزع العناصر داخل البطاقة */
+  align-items: center;
+  text-align: center;
+  background-color: white;
+  box-shadow: 0 0 5px black;
+  transition: transform 0.6s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgb(227, 190, 7);
+}
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 10px 50px;
+  /* background-color: rgb(255, 217, 0); */
+  background-color: #f1b440;
+  border-radius: 20px;
+  font-weight: bold;
+  border: 2px solid rgb(255, 174, 0);
+  color: white;
+}
+.card button:hover {
+  background-color: rgb(232, 161, 30);
+  cursor: pointer;
+}
+.result {
+  color: white;
+  font-weight: bold; 
+  position: flex;
+  align-items: center;
+  justify-items: center;
+  font-size: x-large;
+  text-shadow: 0 0 10px black;
+}
+.highlight {
+    /* color: red; */
+    background-color: yellow;
+    font-weight: bold;
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Brick-Built Star Wars™ Logo",
+    "price": 329,
+    "image": "products/Brick-Built Star Wars™ Logo.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mario Kart™ – Interactive LEGO® Mario™ & Standard Kart",
+    "price": 219,
+    "image": "products/Mario Kart™ – Interactive LEGO® Mario™ & Standard Kart.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Wild Animals: Tropical Toucan",
+    "price": 69,
+    "image": "products/Wild Animals.jpg"
+  },
+  {
+    "id": 4,
+    "name": "LEGO Technic Car",
+    "price": 179,
+    "image": "products/Arcade Machine.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Hibiscus",
+    "price": 319,
+    "image": "products/Hibiscus.jpg"
+  },
+  {
+    "id": 6,
+    "name": "How to Train Your Dragon: Toothless",
+    "price": 319,
+    "image": "products/How to Train Your Dragon Toothless.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Lucky & Penny 101 Dalmatians Puppies",
+    "price": 109,
+    "image": "products/Lucky & Penny 101 Dalmatians Puppies.jpg"
+  },
+  {
+    "id": 8,
+    "name": "MARVEL Logo & Minifigures",
+    "price": 499,
+    "image": "products/MARVEL Logo & Minifigures.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Grogu™ with Hover Pram",
+    "price": 489,
+    "image": "products/Grogu™ with Hover Pram.jpg"
+  },
+  {
+    "id": 10,
+    "name": "101 Dalmatians Puppy",
+    "price": 679,
+    "image": "products/101 Dalmatians Puppy.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Exotic Peacock",
+    "price": 89,
+    "image": "products/Exotic Peacock.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Elphaba & Glinda Figures",
+    "price": 239,
+    "image": "products/Elphaba & Glinda Figures.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Magic of Disney",
+    "price": 499,
+    "image": "products/Magic of Disney.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Supply Llama",
+    "price": 169,
+    "image": "products/Supply Llama.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Mona Lisa",
+    "price": 499,
+    "image": "products/Mona Lisa.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Chrysanthemum",
+    "price": 129,
+    "image": "products/Chrysanthemum.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Simba the Lion King Cub",
+    "price": 89,
+    "image": "products/Simba the Lion King Cub.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Brick-Built Gru and Minions",
+    "price": 239,
+    "image": "products/Brick-Built Gru and Minions.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Kawasaki Ninja H2R Motorcycle",
+    "price": 419,
+    "image": "products/Kawasaki Ninja H2R Motorcycle.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Stitch",
+    "price": 309,
+    "image": "products/Stitch.jpg"
+  }
+]
